@@ -1,15 +1,13 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Nefi Serrano's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Nefi Serrano
+Computer Science Student
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="isaac@applesdofall.org">nefi_3902@hotmail.com</a>
+| <a href="www.linkedin.com/in/nefiserrano">My LinkedIn page</a>
 </div>
 
 
@@ -19,70 +17,43 @@ Standing on the shoulders of giants
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+Web Development, Software Development and Data Science
 
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Artifical Intelligence, Machine Learning and Agent Workflows
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+`2023-2027`
+__Brigham Young Univerity-Idaho__
+Bachelor's Degree in Computer Science
 
 
+## Leadership
 
-## Awards
+`2026`
+Officer, *Web Development Society*, Rexburg, Idaho
 
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`2020-2022`
+Full-time missionary, *The Church of Jesus Christ of Latter Day Saints*, Cancun, Mexico
 
 
-## Occupation
+## Experience
 
-`1600`
-__Royal Mint__, London
+`2026`
+__Front-End Developer Intern__, DAKLAND Solutions
 
-- Warden
-- Minted coins
+- Developed MyParBuddy's front end from ground up, delivering a production ready React and TypeScript application for deployment across more than 25 hospitals by building reusable components and cooperating in an Agile development team
+- •	Reduced thousands of dollars on training costs for healthcare organizations by creating an interactive learning platform with secure video modules and quizzes, enabling a scalable onboarding solution for employees and interns
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+`2025`
+__Mentor Support Agent__, Springboard
+
+- -Developed and maintained Power BI dashboards and Excel-based scripts to automate progress tracking for 100+ students, reducing manual reporting time by an estimated 40%
+- Diagnosed and resolved technical blockers for students working across Python, SQL, and web development curricula, improving ticket resolution time through structured troubleshooting workflows
 
 
 
